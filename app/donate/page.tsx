@@ -1,14 +1,14 @@
-import type { Metadata } from "next";
-import Image from "next/image";
-import DonationCard, { StripeDonationCard } from "@/components/donationCard";
-import styles from "./donate.module.css";
+import type { Metadata } from 'next'
+import Image from 'next/image'
+import DonationCard, { StripeDonationCard } from '@/components/donationCard'
+import styles from './donate.module.css'
 
 export const metadata: Metadata = {
-  title: "支持我们 | GIG FOREVER",
-  description: "通过 Zelle 支持 GIG Forever，陪伴华人乳腺癌患者及家人。",
-};
+  title: '支持我们 | GIG FOREVER',
+  description: '通过 Zelle 支持 GIG Forever，陪伴华人乳腺癌患者及家人。',
+}
 
-const stripePaymentLink = "https://buy.stripe.com/00wdR89jh76z6uE0zC9R601";
+const stripePaymentLink = 'https://buy.stripe.com/00wdR89jh76z6uE0zC9R601'
 
 export default function DonatePage() {
   return (
@@ -182,5 +182,5 @@ export default function DonatePage() {
         />
       </svg>
     </main>
-  );
+  )
 }

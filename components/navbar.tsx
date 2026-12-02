@@ -47,7 +47,7 @@ export function NavBar() {
         </svg>
       </label>
 
-      <div className="grow hidden peer-has-checked:flex peer-has-checked:flex-col peer-has-checked:w-full lg:flex lg:!flex-row lg:!w-fit">
+      <div className="grow hidden peer-has-checked:flex peer-has-checked:flex-col peer-has-checked:w-full lg:flex lg:flex-row! lg:w-fit!">
         <div className="flex flex-col lg:flex-row lg:items-center p-4 gap-4 mr-auto">
           <PageLink text="首页" href="/" />
           <DropDown
@@ -160,8 +160,12 @@ function SupportUs() {
       className="flex flex-row items-center rounded-3xl bg-primary text-on-primary shadow-lg w-fit"
     >
       <span className="flex flex-col p-3 pr-0 leading-tight">
-        <span lang="zh-Hans" className="text-xl">支持我们</span>
-        <span lang="en" className="text-sm">Support Us</span>
+        <span lang="zh-Hans" className="text-xl">
+          支持我们
+        </span>
+        <span lang="en" className="text-sm">
+          Support Us
+        </span>
       </span>
       <Image
         className="p-2 overflow-visible m-2"

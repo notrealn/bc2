@@ -4,12 +4,11 @@
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack",
-    "build": "pnpm next-build",
-    "start": "PORT=8080 pnpm next-standalone",
+    "build": "next build",
+    "start": "next start",
+    "standalone-start": "PORT=8080 pnpm next-standalone",
     "docker-build": "docker build -t bc2 .",
     "docker-start": "docker run -p 8080:8080 bc2",
-    "next-build": "next build",
-    "next-start": "next start",
     "next-standalone": "node .next/standalone/server.js",
     "lint": "next lint"
   },
