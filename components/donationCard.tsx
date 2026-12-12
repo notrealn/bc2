@@ -80,17 +80,27 @@ export default function DonationCard() {
         </div>
         <div className="min-w-0">
           <p className={cardDescriptionClassName}>
-            使用您银行的 Zelle 服务，捐款至以下 ID：
+            使用您银行的 Zelle 服务，捐款至以下 Zelle Tag (small letter/小写)：
           </p>
           <p lang="en" className={cardEnglishDescriptionClassName}>
-            Use your bank&apos;s Zelle service to donate to the following ID.
+            Use your bank&apos;s Zelle service to donate to the following tag.
           </p>
-          <div className={cardInsetClassName}>
-            <p className="text-base font-bold tracking-wide text-[#a83c64]">
-              Zelle ID:
+          <div lang="en" className={`${cardInsetClassName} space-y-4`}>
+            <p className="flex flex-wrap items-baseline justify-center gap-x-2 gap-y-1">
+              <span className="text-base font-bold text-[#a83c64]">
+                Zelle tag:
+              </span>
+              <span className="min-w-0 break-all text-3xl font-extrabold tracking-tight text-[#bb426f] sm:text-4xl">
+                gigforever
+              </span>
             </p>
-            <p className="mt-1 break-all text-3xl font-extrabold tracking-tight text-[#bb426f] sm:text-4xl">
-              gigforever
+            <p className="flex flex-wrap items-baseline justify-center gap-x-2 gap-y-1">
+              <span className="text-base font-bold text-[#a83c64]">
+                Business name:
+              </span>
+              <span className="min-w-0 text-2xl font-extrabold tracking-tight text-[#bb426f] sm:text-3xl">
+                GIG FOREVER Inc.
+              </span>
             </p>
           </div>
         </div>
